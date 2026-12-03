@@ -1,0 +1,26 @@
+{
+  "name": "google-classroom-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Google Classroom from a student's point of view, driven by your browser session cookies.",
+  "type": "module",
+  "bin": { "google-classroom-mcp": "dist/index.js" },
+  "main": "dist/index.js",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "prepare": "tsc"
+  },
+  "engines": { "node": ">=18.17" },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3"
+  }
+}
